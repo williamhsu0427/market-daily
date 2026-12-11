@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 07:56",
+ "updated": "2026-12-11 18:57",
  "us": [
   {
    "symbol": "^DJI",
@@ -138,30 +138,30 @@
   "night": {
    "name": "臺指期126",
    "contract": "TXFL6-M",
-   "last": 37695.0,
-   "ref": 38968.0,
-   "change": -1273.0,
-   "pct": -3.27,
-   "open": 39017.0,
-   "high": 39433.0,
-   "low": 37650.0,
-   "volume": 55331,
-   "date": "2026-12-10",
-   "time": "04:59"
+   "last": 36803.0,
+   "ref": 36522.0,
+   "change": 281.0,
+   "pct": 0.77,
+   "open": 36659.0,
+   "high": 36920.0,
+   "low": 36180.0,
+   "volume": 15046,
+   "date": "2026-12-11",
+   "time": "18:57"
   },
   "day": {
    "name": "臺指期126",
    "contract": "TXFL6-F",
-   "last": null,
+   "last": 36554.0,
    "ref": 38968.0,
-   "change": 0.0,
-   "pct": 0.0,
-   "open": null,
-   "high": null,
-   "low": null,
-   "volume": 0,
+   "change": -2414.0,
+   "pct": -6.19,
+   "open": 37500.0,
+   "high": 37584.0,
+   "low": 36480.0,
+   "volume": 142101,
    "date": "2026-12-11",
-   "time": "00:00"
+   "time": "13:45"
   }
  },
  "errors": []
