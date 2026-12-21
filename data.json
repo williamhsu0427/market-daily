@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 07:18",
+ "updated": "2026-12-21 08:31",
  "us": [
   {
    "symbol": "^DJI",
@@ -135,20 +135,6 @@
   }
  ],
  "tw": {
-  "night": {
-   "name": "臺指期017",
-   "contract": "TXFA7-M",
-   "last": 39571.0,
-   "ref": 38729.0,
-   "change": 842.0,
-   "pct": 2.17,
-   "open": 38670.0,
-   "high": 39766.0,
-   "low": 38651.0,
-   "volume": 35406,
-   "date": "2026-12-18",
-   "time": "04:59"
-  },
   "day": {
    "name": "臺指期017",
    "contract": "TXFA7-F",
@@ -164,5 +150,7 @@
    "time": "00:00"
   }
  },
- "errors": []
+ "errors": [
+  "台指期night: HTTP Error 520: <none>"
+ ]
 }
