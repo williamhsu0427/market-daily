@@ -30,6 +30,10 @@ def us_index(sym, name):
     m = r["meta"]
     last = m.get("regularMarketPrice") or pts[-1][1]
     prev = pts[-2][1] if len(pts) > 1 else last
+    try:  # Yahoo 日線偶爾缺前一天的 K 棒，改用 range=1d 的前收比較準
+        prev = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(sym)}?range=1d&interval=1d")["chart"]["result"][0]["meta"]["chartPreviousClose"] or prev
+    except Exception:
+        pass
     t = datetime.fromtimestamp(m.get("regularMarketTime") or pts[-1][0], TPE)
     return {
         "symbol": sym, "name": name, "last": round(last, 2),
