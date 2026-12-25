@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 05:12",
+ "updated": "2026-12-25 09:28",
  "us": [
   {
    "symbol": "^DJI",
@@ -134,35 +134,9 @@
    ]
   }
  ],
- "tw": {
-  "night": {
-   "name": "臺指期017",
-   "contract": "TXFA7-M",
-   "last": 37988.0,
-   "ref": 38287.0,
-   "change": -299.0,
-   "pct": -0.78,
-   "open": 38190.0,
-   "high": 38746.0,
-   "low": 37901.0,
-   "volume": 19442,
-   "date": "2026-12-24",
-   "time": "04:59"
-  },
-  "day": {
-   "name": "臺指期017",
-   "contract": "TXFA7-F",
-   "last": 38306.0,
-   "ref": 37364.0,
-   "change": 942.0,
-   "pct": 2.52,
-   "open": 37935.0,
-   "high": 38471.0,
-   "low": 37777.0,
-   "volume": 82619,
-   "date": "2026-12-24",
-   "time": "13:45"
-  }
- },
- "errors": []
+ "tw": {},
+ "errors": [
+  "台指期night: HTTP Error 403: Forbidden",
+  "台指期day: HTTP Error 403: Forbidden"
+ ]
 }
