@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 06:38",
+ "updated": "2026-12-30 09:57",
  "us": [
   {
    "symbol": "^DJI",
@@ -152,16 +152,16 @@
   "day": {
    "name": "臺指期017",
    "contract": "TXFA7-F",
-   "last": null,
+   "last": 38807.0,
    "ref": 39079.0,
-   "change": 0.0,
-   "pct": 0.0,
-   "open": null,
-   "high": null,
-   "low": null,
-   "volume": 0,
+   "change": -272.0,
+   "pct": -0.7,
+   "open": 38856.0,
+   "high": 38984.0,
+   "low": 38580.0,
+   "volume": 15479,
    "date": "2026-12-30",
-   "time": "00:00"
+   "time": "09:57"
   }
  },
  "errors": []
