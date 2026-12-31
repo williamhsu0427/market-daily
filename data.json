@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31 09:45",
+ "updated": "2026-12-31 15:50",
  "us": [
   {
    "symbol": "^DJI",
    "name": "道瓊工業",
    "last": 49962.51,
-   "change": -493.43,
+   "change": -493.39,
    "pct": -0.98,
    "high": 50495.69,
    "low": 49858.83,
@@ -138,9 +138,35 @@
    ]
   }
  ],
- "tw": {},
- "errors": [
-  "台指期night: HTTP Error 403: Forbidden",
-  "台指期day: HTTP Error 403: Forbidden"
- ]
+ "tw": {
+  "night": {
+   "name": "臺指期017",
+   "contract": "TXFA7-M",
+   "last": 38749.0,
+   "ref": 38875.0,
+   "change": -126.0,
+   "pct": -0.32,
+   "open": 38780.0,
+   "high": 38819.0,
+   "low": 38652.0,
+   "volume": 1965,
+   "date": "2026-12-31",
+   "time": "15:50"
+  },
+  "day": {
+   "name": "臺指期017",
+   "contract": "TXFA7-F",
+   "last": 38870.0,
+   "ref": 39190.0,
+   "change": -320.0,
+   "pct": -0.82,
+   "open": 38425.0,
+   "high": 39205.0,
+   "low": 38424.0,
+   "volume": 66867,
+   "date": "2026-12-31",
+   "time": "13:44"
+  }
+ },
+ "errors": []
 }
